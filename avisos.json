@@ -1,6 +1,22 @@
 {
- "actualizado": 1795872014.8451517,
+ "actualizado": 1795882812.6696076,
  "avisos": [
+  {
+   "ts": 1795882330.6078298,
+   "tipo": "Guía",
+   "texto": "qué es el régimen del mercado",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1641"
+  },
+  {
+   "ts": 1795881937.6252575,
+   "tipo": "Señal",
+   "texto": "acuerdo de líderes $BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1639"
+  },
   {
    "ts": 1795871292.2275782,
    "tipo": "Edición del radar",
@@ -174,28 +190,6 @@
     "BTC"
    ],
    "url": "https://t.me/LideresCripto/1610"
-  },
-  {
-   "ts": 1795612460.7374704,
-   "tipo": "Edición del radar",
-   "texto": "radar 25.11 08:14",
-   "monedas": [
-    "BTC",
-    "ZEC",
-    "ETH",
-    "VVV",
-    "SNXX",
-    "MON",
-    "BLESS"
-   ],
-   "url": "https://t.me/LideresCripto/1605"
-  },
-  {
-   "ts": 1795567451.4370732,
-   "tipo": "Noticias",
-   "texto": "noticias 24.11 19:44",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1604"
   }
  ]
 }
