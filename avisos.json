@@ -1,6 +1,15 @@
 {
- "actualizado": 1795958406.733448,
+ "actualizado": 1795987205.383958,
  "avisos": [
+  {
+   "ts": 1795986663.309096,
+   "tipo": "Señal",
+   "texto": "historia HYPE",
+   "monedas": [
+    "HYPE"
+   ],
+   "url": "https://t.me/LideresCripto/1648"
+  },
   {
    "ts": 1795957644.0236976,
    "tipo": "Edición del radar",
@@ -180,15 +189,6 @@
    "texto": "qué es un desbloqueo",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1621"
-  },
-  {
-   "ts": 1795709121.8002436,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $ZEC",
-   "monedas": [
-    "ZEC"
-   ],
-   "url": "https://t.me/LideresCripto/1619"
   }
  ]
 }
