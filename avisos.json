@@ -1,6 +1,24 @@
 {
- "actualizado": 1795915207.1750808,
+ "actualizado": 1795944005.430926,
  "avisos": [
+  {
+   "ts": 1795940632.8500173,
+   "tipo": "Señal",
+   "texto": "liquidaciones $ETH",
+   "monedas": [
+    "ETH"
+   ],
+   "url": "https://t.me/LideresCripto/1645"
+  },
+  {
+   "ts": 1795940571.418887,
+   "tipo": "Señal",
+   "texto": "liquidaciones $SOL",
+   "monedas": [
+    "SOL"
+   ],
+   "url": "https://t.me/LideresCripto/1644"
+  },
   {
    "ts": 1795913064.9849355,
    "tipo": "Noticias",
@@ -172,22 +190,6 @@
     "VVV"
    ],
    "url": "https://t.me/LideresCripto/1617"
-  },
-  {
-   "ts": 1795653401.6165454,
-   "tipo": "Noticias",
-   "texto": "noticias 25.11 19:36",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1616"
-  },
-  {
-   "ts": 1795641136.392327,
-   "tipo": "Señal",
-   "texto": "historia ETH",
-   "monedas": [
-    "ETH"
-   ],
-   "url": "https://t.me/LideresCripto/1613"
   }
  ]
 }
