@@ -1,6 +1,19 @@
 {
- "actualizado": 1795944005.430926,
+ "actualizado": 1795958406.733448,
  "avisos": [
+  {
+   "ts": 1795957644.0236976,
+   "tipo": "Edición del radar",
+   "texto": "radar 29.11 08:07",
+   "monedas": [
+    "BTC",
+    "SOL",
+    "XMR",
+    "EVAA",
+    "ETH"
+   ],
+   "url": "https://t.me/LideresCripto/1646"
+  },
   {
    "ts": 1795940632.8500173,
    "tipo": "Señal",
@@ -176,20 +189,6 @@
     "ZEC"
    ],
    "url": "https://t.me/LideresCripto/1619"
-  },
-  {
-   "ts": 1795698486.9257624,
-   "tipo": "Edición del radar",
-   "texto": "radar 26.11 08:08",
-   "monedas": [
-    "ETH",
-    "BTC",
-    "ZEC",
-    "MMT",
-    "HYPE",
-    "VVV"
-   ],
-   "url": "https://t.me/LideresCripto/1617"
   }
  ]
 }
