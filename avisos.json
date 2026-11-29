@@ -1,6 +1,13 @@
 {
- "actualizado": 1795900821.272308,
+ "actualizado": 1795915207.1750808,
  "avisos": [
+  {
+   "ts": 1795913064.9849355,
+   "tipo": "Noticias",
+   "texto": "noticias 28.11 19:44",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1643"
+  },
   {
    "ts": 1795899678.3796856,
    "tipo": "Señal",
@@ -181,15 +188,6 @@
     "ETH"
    ],
    "url": "https://t.me/LideresCripto/1613"
-  },
-  {
-   "ts": 1795634579.7033563,
-   "tipo": "Señal",
-   "texto": "liquidaciones $SOL",
-   "monedas": [
-    "SOL"
-   ],
-   "url": "https://t.me/LideresCripto/1612"
   }
  ]
 }
