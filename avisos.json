@@ -1,6 +1,15 @@
 {
- "actualizado": 1795987205.383958,
+ "actualizado": 1795994408.7578433,
  "avisos": [
+  {
+   "ts": 1795993446.4489841,
+   "tipo": "Resultados",
+   "texto": "análisis ETH",
+   "monedas": [
+    "ETH"
+   ],
+   "url": "https://t.me/LideresCripto/1649"
+  },
   {
    "ts": 1795986663.309096,
    "tipo": "Señal",
@@ -182,13 +191,6 @@
     "ZEC"
    ],
    "url": "https://t.me/LideresCripto/1622"
-  },
-  {
-   "ts": 1795709475.8822162,
-   "tipo": "Guía",
-   "texto": "qué es un desbloqueo",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1621"
   }
  ]
 }
