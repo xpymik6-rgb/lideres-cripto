@@ -1,6 +1,15 @@
 {
- "actualizado": 1796016008.4909482,
+ "actualizado": 1796034007.6838717,
  "avisos": [
+  {
+   "ts": 1796030577.89456,
+   "tipo": "Señal",
+   "texto": "pump $FIGHT",
+   "monedas": [
+    "FIGHT"
+   ],
+   "url": "https://t.me/LideresCripto/1654"
+  },
   {
    "ts": 1796015138.9357817,
    "tipo": "Señal",
@@ -183,13 +192,6 @@
     "ETH"
    ],
    "url": "https://t.me/LideresCripto/1626"
-  },
-  {
-   "ts": 1795739994.9393108,
-   "tipo": "Noticias",
-   "texto": "noticias 26.11 19:39",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1625"
   }
  ]
 }
