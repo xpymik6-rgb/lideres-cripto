@@ -1,6 +1,13 @@
 {
- "actualizado": 1796044810.4016936,
+ "actualizado": 1796055608.0074425,
  "avisos": [
+  {
+   "ts": 1796055125.6934159,
+   "tipo": "Guía",
+   "texto": "cómo usar las señales",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1658"
+  },
   {
    "ts": 1796043966.6117606,
    "tipo": "Edición del radar",
@@ -187,15 +194,6 @@
     "MMT"
    ],
    "url": "https://t.me/LideresCripto/1629"
-  },
-  {
-   "ts": 1795763317.725052,
-   "tipo": "Señal",
-   "texto": "tres confirmaciones $XMR",
-   "monedas": [
-    "XMR"
-   ],
-   "url": "https://t.me/LideresCripto/1628"
   }
  ]
 }
