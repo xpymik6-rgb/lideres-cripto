@@ -1,6 +1,19 @@
 {
- "actualizado": 1796034007.6838717,
+ "actualizado": 1796044810.4016936,
  "avisos": [
+  {
+   "ts": 1796043966.6117606,
+   "tipo": "Edición del radar",
+   "texto": "radar 30.11 08:06",
+   "monedas": [
+    "BTC",
+    "ZEC",
+    "ETH",
+    "FIGHT",
+    "EVAA"
+   ],
+   "url": "https://t.me/LideresCripto/1655"
+  },
   {
    "ts": 1796030577.89456,
    "tipo": "Señal",
@@ -183,15 +196,6 @@
     "XMR"
    ],
    "url": "https://t.me/LideresCripto/1628"
-  },
-  {
-   "ts": 1795755920.9788823,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $ETH",
-   "monedas": [
-    "ETH"
-   ],
-   "url": "https://t.me/LideresCripto/1626"
   }
  ]
 }
