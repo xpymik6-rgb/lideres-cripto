@@ -1,6 +1,20 @@
 {
- "actualizado": 1796001607.0316935,
+ "actualizado": 1796005213.6221433,
  "avisos": [
+  {
+   "ts": 1796002329.5130315,
+   "tipo": "Resultados",
+   "texto": "resultados semana 29.11",
+   "monedas": [
+    "SHOW",
+    "SUI",
+    "JACKSON",
+    "FF",
+    "GEC",
+    "KITE"
+   ],
+   "url": "https://t.me/LideresCripto/1652"
+  },
   {
    "ts": 1795998682.2543128,
    "tipo": "Noticias",
@@ -176,15 +190,6 @@
     "HYPE"
    ],
    "url": "https://t.me/LideresCripto/1624"
-  },
-  {
-   "ts": 1795717206.401752,
-   "tipo": "Señal",
-   "texto": "pump $MMT",
-   "monedas": [
-    "MMT"
-   ],
-   "url": "https://t.me/LideresCripto/1623"
   }
  ]
 }
