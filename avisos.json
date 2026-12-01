@@ -1,6 +1,15 @@
 {
- "actualizado": 1796131217.7608306,
+ "actualizado": 1796134805.5011914,
  "avisos": [
+  {
+   "ts": 1796133971.7846553,
+   "tipo": "Señal",
+   "texto": "acuerdo de líderes $ETH",
+   "monedas": [
+    "ETH"
+   ],
+   "url": "https://t.me/LideresCripto/1665"
+  },
   {
    "ts": 1796130614.546161,
    "tipo": "Edición del radar",
@@ -183,15 +192,6 @@
    "texto": "qué es el régimen del mercado",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1641"
-  },
-  {
-   "ts": 1795881937.6252575,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $BTC",
-   "monedas": [
-    "BTC"
-   ],
-   "url": "https://t.me/LideresCripto/1639"
   }
  ]
 }
