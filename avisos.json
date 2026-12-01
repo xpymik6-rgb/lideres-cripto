@@ -1,6 +1,15 @@
 {
- "actualizado": 1796134805.5011914,
+ "actualizado": 1796160006.1689723,
  "avisos": [
+  {
+   "ts": 1796158983.5925858,
+   "tipo": "Señal",
+   "texto": "historia HYPE",
+   "monedas": [
+    "HYPE"
+   ],
+   "url": "https://t.me/LideresCripto/1667"
+  },
   {
    "ts": 1796133971.7846553,
    "tipo": "Señal",
@@ -185,13 +194,6 @@
     "BTC"
    ],
    "url": "https://t.me/LideresCripto/1642"
-  },
-  {
-   "ts": 1795882330.6078298,
-   "tipo": "Guía",
-   "texto": "qué es el régimen del mercado",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1641"
   }
  ]
 }
