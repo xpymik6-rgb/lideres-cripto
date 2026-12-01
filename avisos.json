@@ -1,6 +1,15 @@
 {
- "actualizado": 1796088013.7709467,
+ "actualizado": 1796109607.0015178,
  "avisos": [
+  {
+   "ts": 1796108080.5082455,
+   "tipo": "Señal",
+   "texto": "pump $EVAA",
+   "monedas": [
+    "EVAA"
+   ],
+   "url": "https://t.me/LideresCripto/1662"
+  },
   {
    "ts": 1796085254.9621623,
    "tipo": "Noticias",
@@ -183,15 +192,6 @@
     "WLFI"
    ],
    "url": "https://t.me/LideresCripto/1636"
-  },
-  {
-   "ts": 1795858328.11967,
-   "tipo": "Señal",
-   "texto": "pump $EVAA",
-   "monedas": [
-    "EVAA"
-   ],
-   "url": "https://t.me/LideresCripto/1635"
   }
  ]
 }
