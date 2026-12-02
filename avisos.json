@@ -1,6 +1,15 @@
 {
- "actualizado": 1796174417.3594196,
+ "actualizado": 1796214008.1992836,
  "avisos": [
+  {
+   "ts": 1796213272.2584348,
+   "tipo": "Señal",
+   "texto": "pump $MEME",
+   "monedas": [
+    "MEME"
+   ],
+   "url": "https://t.me/LideresCripto/1669"
+  },
   {
    "ts": 1796172194.2857118,
    "tipo": "Noticias",
@@ -185,13 +194,6 @@
     "SOL"
    ],
    "url": "https://t.me/LideresCripto/1644"
-  },
-  {
-   "ts": 1795913064.9849355,
-   "tipo": "Noticias",
-   "texto": "noticias 28.11 19:44",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1643"
   }
  ]
 }
