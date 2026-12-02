@@ -1,6 +1,13 @@
 {
- "actualizado": 1796217602.802729,
+ "actualizado": 1796228416.5494964,
  "avisos": [
+  {
+   "ts": 1796227994.4511194,
+   "tipo": "Guía",
+   "texto": "qué es un pump",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1672"
+  },
   {
    "ts": 1796217139.7175336,
    "tipo": "Edición del radar",
@@ -190,15 +197,6 @@
     "ETH"
    ],
    "url": "https://t.me/LideresCripto/1646"
-  },
-  {
-   "ts": 1795940632.8500173,
-   "tipo": "Señal",
-   "texto": "liquidaciones $ETH",
-   "monedas": [
-    "ETH"
-   ],
-   "url": "https://t.me/LideresCripto/1645"
   }
  ]
 }
