@@ -1,6 +1,19 @@
 {
- "actualizado": 1796304008.5033293,
+ "actualizado": 1796318419.6477609,
  "avisos": [
+  {
+   "ts": 1796317816.5484095,
+   "tipo": "Resultados",
+   "texto": "vitrina Pro 03.12",
+   "monedas": [
+    "ETH",
+    "BTC",
+    "SOL",
+    "XRP",
+    "ZEC"
+   ],
+   "url": "https://t.me/LideresCripto/1686"
+  },
   {
    "ts": 1796303125.2205098,
    "tipo": "Edición del radar",
@@ -183,15 +196,6 @@
     "EVAA"
    ],
    "url": "https://t.me/LideresCripto/1655"
-  },
-  {
-   "ts": 1796030577.89456,
-   "tipo": "Señal",
-   "texto": "pump $FIGHT",
-   "monedas": [
-    "FIGHT"
-   ],
-   "url": "https://t.me/LideresCripto/1654"
   }
  ]
 }
