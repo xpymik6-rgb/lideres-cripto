@@ -1,6 +1,15 @@
 {
- "actualizado": 1796318419.6477609,
+ "actualizado": 1796332804.995299,
  "avisos": [
+  {
+   "ts": 1796332442.5848725,
+   "tipo": "Señal",
+   "texto": "historia BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1687"
+  },
   {
    "ts": 1796317816.5484095,
    "tipo": "Resultados",
@@ -183,19 +192,6 @@
    "texto": "cómo usar las señales",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1658"
-  },
-  {
-   "ts": 1796043966.6117606,
-   "tipo": "Edición del radar",
-   "texto": "radar 30.11 08:06",
-   "monedas": [
-    "BTC",
-    "ZEC",
-    "ETH",
-    "FIGHT",
-    "EVAA"
-   ],
-   "url": "https://t.me/LideresCripto/1655"
   }
  ]
 }
