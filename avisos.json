@@ -1,6 +1,24 @@
 {
- "actualizado": 1796260814.9624329,
+ "actualizado": 1796278821.5774841,
  "avisos": [
+  {
+   "ts": 1796275576.652031,
+   "tipo": "Señal",
+   "texto": "liquidaciones $BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1680"
+  },
+  {
+   "ts": 1796275455.264108,
+   "tipo": "Señal",
+   "texto": "liquidaciones $XRP",
+   "monedas": [
+    "XRP"
+   ],
+   "url": "https://t.me/LideresCripto/1679"
+  },
   {
    "ts": 1796258350.3451235,
    "tipo": "Noticias",
@@ -170,27 +188,6 @@
     "ZEC"
    ],
    "url": "https://t.me/LideresCripto/1653"
-  },
-  {
-   "ts": 1796002329.5130315,
-   "tipo": "Resultados",
-   "texto": "resultados semana 29.11",
-   "monedas": [
-    "SHOW",
-    "SUI",
-    "JACKSON",
-    "FF",
-    "GEC",
-    "KITE"
-   ],
-   "url": "https://t.me/LideresCripto/1652"
-  },
-  {
-   "ts": 1795998682.2543128,
-   "tipo": "Noticias",
-   "texto": "noticias 29.11 19:31",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1651"
   }
  ]
 }
