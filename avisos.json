@@ -1,6 +1,13 @@
 {
- "actualizado": 1796332804.995299,
+ "actualizado": 1796347214.301158,
  "avisos": [
+  {
+   "ts": 1796344507.263792,
+   "tipo": "Noticias",
+   "texto": "noticias 03.12 19:35",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1690"
+  },
   {
    "ts": 1796332442.5848725,
    "tipo": "Señal",
@@ -185,13 +192,6 @@
     "SOL"
    ],
    "url": "https://t.me/LideresCripto/1659"
-  },
-  {
-   "ts": 1796055125.6934159,
-   "tipo": "Guía",
-   "texto": "cómo usar las señales",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1658"
   }
  ]
 }
