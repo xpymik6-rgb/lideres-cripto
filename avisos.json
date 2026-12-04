@@ -1,6 +1,13 @@
 {
- "actualizado": 1796390411.58564,
+ "actualizado": 1796401211.9420176,
  "avisos": [
+  {
+   "ts": 1796400849.551085,
+   "tipo": "Guía",
+   "texto": "cuánto arriesgar",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1699"
+  },
   {
    "ts": 1796389868.1219049,
    "tipo": "Edición del radar",
@@ -185,15 +192,6 @@
     "EUL"
    ],
    "url": "https://t.me/LideresCripto/1663"
-  },
-  {
-   "ts": 1796108080.5082455,
-   "tipo": "Señal",
-   "texto": "pump $EVAA",
-   "monedas": [
-    "EVAA"
-   ],
-   "url": "https://t.me/LideresCripto/1662"
   }
  ]
 }
