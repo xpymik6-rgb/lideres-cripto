@@ -1,6 +1,24 @@
 {
- "actualizado": 1796347214.301158,
+ "actualizado": 1796361612.6220565,
  "avisos": [
+  {
+   "ts": 1796360740.722924,
+   "tipo": "Señal",
+   "texto": "acuerdo de líderes $ZEC",
+   "monedas": [
+    "ZEC"
+   ],
+   "url": "https://t.me/LideresCripto/1693"
+  },
+  {
+   "ts": 1796360739.899598,
+   "tipo": "Señal",
+   "texto": "acuerdo de líderes $HYPE",
+   "monedas": [
+    "HYPE"
+   ],
+   "url": "https://t.me/LideresCripto/1691"
+  },
   {
    "ts": 1796344507.263792,
    "tipo": "Noticias",
@@ -170,28 +188,6 @@
    "texto": "noticias 30.11 19:34",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1661"
-  },
-  {
-   "ts": 1796073009.856045,
-   "tipo": "Señal",
-   "texto": "historia BTC",
-   "monedas": [
-    "BTC"
-   ],
-   "url": "https://t.me/LideresCripto/1660"
-  },
-  {
-   "ts": 1796058722.754517,
-   "tipo": "Resultados",
-   "texto": "vitrina Pro 30.11",
-   "monedas": [
-    "ZEC",
-    "XMR",
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "url": "https://t.me/LideresCripto/1659"
   }
  ]
 }
