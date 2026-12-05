@@ -1,6 +1,15 @@
 {
- "actualizado": 1796476822.0400095,
+ "actualizado": 1796505611.5194814,
  "avisos": [
+  {
+   "ts": 1796505008.8858247,
+   "tipo": "Señal",
+   "texto": "historia BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1711"
+  },
   {
    "ts": 1796475737.683197,
    "tipo": "Edición del radar",
@@ -176,20 +185,6 @@
    "texto": "qué es un pump",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1672"
-  },
-  {
-   "ts": 1796217139.7175336,
-   "tipo": "Edición del radar",
-   "texto": "radar 02.12 08:12",
-   "monedas": [
-    "ETH",
-    "BTC",
-    "ZEC",
-    "MEME",
-    "EVAA",
-    "FIGHT"
-   ],
-   "url": "https://t.me/LideresCripto/1670"
   }
  ]
 }
