@@ -1,6 +1,18 @@
 {
- "actualizado": 1796451612.1415496,
+ "actualizado": 1796476822.0400095,
  "avisos": [
+  {
+   "ts": 1796475737.683197,
+   "tipo": "Edición del radar",
+   "texto": "radar 05.12 08:02",
+   "monedas": [
+    "BTC",
+    "ETH",
+    "HYPE",
+    "ZEC"
+   ],
+   "url": "https://t.me/LideresCripto/1709"
+  },
   {
    "ts": 1796449800.9932497,
    "tipo": "Señal",
@@ -178,15 +190,6 @@
     "FIGHT"
    ],
    "url": "https://t.me/LideresCripto/1670"
-  },
-  {
-   "ts": 1796213272.2584348,
-   "tipo": "Señal",
-   "texto": "pump $MEME",
-   "monedas": [
-    "MEME"
-   ],
-   "url": "https://t.me/LideresCripto/1669"
   }
  ]
 }
