@@ -1,6 +1,15 @@
 {
- "actualizado": 1796448005.0375588,
+ "actualizado": 1796451612.1415496,
  "avisos": [
+  {
+   "ts": 1796449800.9932497,
+   "tipo": "Señal",
+   "texto": "liquidaciones $BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1706"
+  },
   {
    "ts": 1796447153.8599658,
    "tipo": "Señal",
@@ -178,13 +187,6 @@
     "MEME"
    ],
    "url": "https://t.me/LideresCripto/1669"
-  },
-  {
-   "ts": 1796172194.2857118,
-   "tipo": "Noticias",
-   "texto": "noticias 01.12 19:43",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1668"
   }
  ]
 }
