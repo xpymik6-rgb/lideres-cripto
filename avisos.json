@@ -1,6 +1,15 @@
 {
- "actualizado": 1796433603.7486684,
+ "actualizado": 1796448005.0375588,
  "avisos": [
+  {
+   "ts": 1796447153.8599658,
+   "tipo": "Señal",
+   "texto": "acuerdo de líderes $ETH",
+   "monedas": [
+    "ETH"
+   ],
+   "url": "https://t.me/LideresCripto/1704"
+  },
   {
    "ts": 1796431027.8050005,
    "tipo": "Noticias",
@@ -176,15 +185,6 @@
    "texto": "noticias 01.12 19:43",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1668"
-  },
-  {
-   "ts": 1796158983.5925858,
-   "tipo": "Señal",
-   "texto": "historia HYPE",
-   "monedas": [
-    "HYPE"
-   ],
-   "url": "https://t.me/LideresCripto/1667"
   }
  ]
 }
