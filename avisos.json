@@ -1,6 +1,13 @@
 {
- "actualizado": 1796505611.5194814,
+ "actualizado": 1796520020.2897015,
  "avisos": [
+  {
+   "ts": 1796517195.0823052,
+   "tipo": "Noticias",
+   "texto": "noticias 05.12 19:33",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1712"
+  },
   {
    "ts": 1796505008.8858247,
    "tipo": "Señal",
@@ -178,13 +185,6 @@
     "BTC"
    ],
    "url": "https://t.me/LideresCripto/1673"
-  },
-  {
-   "ts": 1796227994.4511194,
-   "tipo": "Guía",
-   "texto": "qué es un pump",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1672"
   }
  ]
 }
