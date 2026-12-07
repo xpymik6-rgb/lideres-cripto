@@ -1,6 +1,20 @@
 {
- "actualizado": 1796628003.633729,
+ "actualizado": 1796649602.411484,
  "avisos": [
+  {
+   "ts": 1796649018.8221967,
+   "tipo": "Edición del radar",
+   "texto": "radar 07.12 08:10",
+   "monedas": [
+    "BTC",
+    "HYPE",
+    "ETH",
+    "POWER",
+    "STRK",
+    "ZEC"
+   ],
+   "url": "https://t.me/LideresCripto/1729"
+  },
   {
    "ts": 1796627158.5277889,
    "tipo": "Señal",
@@ -176,15 +190,6 @@
     "EVAA"
    ],
    "url": "https://t.me/LideresCripto/1695"
-  },
-  {
-   "ts": 1796360740.722924,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $ZEC",
-   "monedas": [
-    "ZEC"
-   ],
-   "url": "https://t.me/LideresCripto/1693"
   }
  ]
 }
