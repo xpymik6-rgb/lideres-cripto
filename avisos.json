@@ -1,6 +1,15 @@
 {
- "actualizado": 1796620805.0572705,
+ "actualizado": 1796628003.633729,
  "avisos": [
+  {
+   "ts": 1796627158.5277889,
+   "tipo": "Señal",
+   "texto": "acuerdo de líderes $ETH",
+   "monedas": [
+    "ETH"
+   ],
+   "url": "https://t.me/LideresCripto/1727"
+  },
   {
    "ts": 1796619945.601847,
    "tipo": "Señal",
@@ -176,15 +185,6 @@
     "ZEC"
    ],
    "url": "https://t.me/LideresCripto/1693"
-  },
-  {
-   "ts": 1796360739.899598,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $HYPE",
-   "monedas": [
-    "HYPE"
-   ],
-   "url": "https://t.me/LideresCripto/1691"
   }
  ]
 }
