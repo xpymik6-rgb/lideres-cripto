@@ -1,6 +1,20 @@
 {
- "actualizado": 1796606421.4135761,
+ "actualizado": 1796610008.946736,
  "avisos": [
+  {
+   "ts": 1796607544.5423644,
+   "tipo": "Resultados",
+   "texto": "resultados semana 06.12",
+   "monedas": [
+    "ADI",
+    "RYO",
+    "RAIN",
+    "RAVE",
+    "UB",
+    "PUMP"
+   ],
+   "url": "https://t.me/LideresCripto/1724"
+  },
   {
    "ts": 1796604198.4178486,
    "tipo": "Noticias",
@@ -169,15 +183,6 @@
    "texto": "noticias 03.12 19:35",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1690"
-  },
-  {
-   "ts": 1796332442.5848725,
-   "tipo": "Señal",
-   "texto": "historia BTC",
-   "monedas": [
-    "BTC"
-   ],
-   "url": "https://t.me/LideresCripto/1687"
   }
  ]
 }
