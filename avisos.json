@@ -1,6 +1,19 @@
 {
- "actualizado": 1796649602.411484,
+ "actualizado": 1796664022.1296482,
  "avisos": [
+  {
+   "ts": 1796663358.3621042,
+   "tipo": "Resultados",
+   "texto": "vitrina Pro 07.12",
+   "monedas": [
+    "BTC",
+    "HYPE",
+    "XRP",
+    "ZEC",
+    "SOL"
+   ],
+   "url": "https://t.me/LideresCripto/1733"
+  },
   {
    "ts": 1796649018.8221967,
    "tipo": "Edición del radar",
@@ -177,19 +190,6 @@
    "texto": "cuánto arriesgar",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1699"
-  },
-  {
-   "ts": 1796389868.1219049,
-   "tipo": "Edición del radar",
-   "texto": "radar 04.12 08:11",
-   "monedas": [
-    "BTC",
-    "ETH",
-    "ZEC",
-    "HYPE",
-    "EVAA"
-   ],
-   "url": "https://t.me/LideresCripto/1695"
   }
  ]
 }
