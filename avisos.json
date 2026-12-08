@@ -1,6 +1,24 @@
 {
- "actualizado": 1796692821.4475183,
+ "actualizado": 1796707222.2841365,
  "avisos": [
+  {
+   "ts": 1796706654.152775,
+   "tipo": "Señal",
+   "texto": "pump $ZETA",
+   "monedas": [
+    "ZETA"
+   ],
+   "url": "https://t.me/LideresCripto/1738"
+  },
+  {
+   "ts": 1796706352.9243546,
+   "tipo": "Señal",
+   "texto": "acuerdo de líderes $BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1736"
+  },
   {
    "ts": 1796690176.045949,
    "tipo": "Noticias",
@@ -174,22 +192,6 @@
     "BTC"
    ],
    "url": "https://t.me/LideresCripto/1706"
-  },
-  {
-   "ts": 1796447153.8599658,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $ETH",
-   "monedas": [
-    "ETH"
-   ],
-   "url": "https://t.me/LideresCripto/1704"
-  },
-  {
-   "ts": 1796431027.8050005,
-   "tipo": "Noticias",
-   "texto": "noticias 04.12 19:37",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1703"
   }
  ]
 }
