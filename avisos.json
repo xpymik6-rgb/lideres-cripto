@@ -1,6 +1,13 @@
 {
- "actualizado": 1796678407.4258552,
+ "actualizado": 1796692821.4475183,
  "avisos": [
+  {
+   "ts": 1796690176.045949,
+   "tipo": "Noticias",
+   "texto": "noticias 07.12 19:36",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1735"
+  },
   {
    "ts": 1796677744.8901873,
    "tipo": "Señal",
@@ -183,15 +190,6 @@
    "texto": "noticias 04.12 19:37",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1703"
-  },
-  {
-   "ts": 1796418799.8710508,
-   "tipo": "Señal",
-   "texto": "historia BTC",
-   "monedas": [
-    "BTC"
-   ],
-   "url": "https://t.me/LideresCripto/1702"
   }
  ]
 }
