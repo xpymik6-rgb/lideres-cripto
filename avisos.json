@@ -1,6 +1,15 @@
 {
- "actualizado": 1796808018.5269256,
+ "actualizado": 1796815220.976906,
  "avisos": [
+  {
+   "ts": 1796813476.021705,
+   "tipo": "Señal",
+   "texto": "pump $EDEN",
+   "monedas": [
+    "EDEN"
+   ],
+   "url": "https://t.me/LideresCripto/1746"
+  },
   {
    "ts": 1796807165.1730127,
    "tipo": "Señal",
@@ -179,18 +188,6 @@
    "texto": "dónde poner la salida",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1718"
-  },
-  {
-   "ts": 1796562787.8158603,
-   "tipo": "Edición del radar",
-   "texto": "radar 06.12 08:13",
-   "monedas": [
-    "BTC",
-    "ZEC",
-    "ETH",
-    "EVAA"
-   ],
-   "url": "https://t.me/LideresCripto/1716"
   }
  ]
 }
