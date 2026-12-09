@@ -1,6 +1,15 @@
 {
- "actualizado": 1796779212.181469,
+ "actualizado": 1796808018.5269256,
  "avisos": [
+  {
+   "ts": 1796807165.1730127,
+   "tipo": "Señal",
+   "texto": "acuerdo de líderes $ETH",
+   "monedas": [
+    "ETH"
+   ],
+   "url": "https://t.me/LideresCripto/1744"
+  },
   {
    "ts": 1796776929.8812673,
    "tipo": "Noticias",
@@ -182,15 +191,6 @@
     "EVAA"
    ],
    "url": "https://t.me/LideresCripto/1716"
-  },
-  {
-   "ts": 1796538838.1838582,
-   "tipo": "Señal",
-   "texto": "pump $EVAA",
-   "monedas": [
-    "EVAA"
-   ],
-   "url": "https://t.me/LideresCripto/1713"
   }
  ]
 }
