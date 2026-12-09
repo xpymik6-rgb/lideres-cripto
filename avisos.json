@@ -1,6 +1,13 @@
 {
- "actualizado": 1796764813.3071904,
+ "actualizado": 1796779212.181469,
  "avisos": [
+  {
+   "ts": 1796776929.8812673,
+   "tipo": "Noticias",
+   "texto": "noticias 08.12 19:42",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1743"
+  },
   {
    "ts": 1796764150.523809,
    "tipo": "Señal",
@@ -184,13 +191,6 @@
     "EVAA"
    ],
    "url": "https://t.me/LideresCripto/1713"
-  },
-  {
-   "ts": 1796517195.0823052,
-   "tipo": "Noticias",
-   "texto": "noticias 05.12 19:33",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1712"
   }
  ]
 }
