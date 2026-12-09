@@ -1,6 +1,19 @@
 {
- "actualizado": 1796815220.976906,
+ "actualizado": 1796822420.537189,
  "avisos": [
+  {
+   "ts": 1796821997.972496,
+   "tipo": "Edición del radar",
+   "texto": "radar 09.12 08:13",
+   "monedas": [
+    "BTC",
+    "DOGE",
+    "ETH",
+    "EDEN",
+    "ZETA"
+   ],
+   "url": "https://t.me/LideresCripto/1747"
+  },
   {
    "ts": 1796813476.021705,
    "tipo": "Señal",
@@ -181,13 +194,6 @@
     "POWER"
    ],
    "url": "https://t.me/LideresCripto/1719"
-  },
-  {
-   "ts": 1796573048.2086313,
-   "tipo": "Guía",
-   "texto": "dónde poner la salida",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1718"
   }
  ]
 }
