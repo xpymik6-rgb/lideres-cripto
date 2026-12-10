@@ -1,6 +1,13 @@
 {
- "actualizado": 1796908810.4594297,
+ "actualizado": 1796919621.728225,
  "avisos": [
+  {
+   "ts": 1796918898.9559653,
+   "tipo": "Guía",
+   "texto": "por qué el precio de liquidación importa",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1762"
+  },
   {
    "ts": 1796908388.7321572,
    "tipo": "Edición del radar",
@@ -183,15 +190,6 @@
     "ETH"
    ],
    "url": "https://t.me/LideresCripto/1727"
-  },
-  {
-   "ts": 1796619945.601847,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $ZEC",
-   "monedas": [
-    "ZEC"
-   ],
-   "url": "https://t.me/LideresCripto/1725"
   }
  ]
 }
