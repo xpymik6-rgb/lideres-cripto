@@ -1,6 +1,18 @@
 {
- "actualizado": 1796905217.030209,
+ "actualizado": 1796908810.4594297,
  "avisos": [
+  {
+   "ts": 1796908388.7321572,
+   "tipo": "Edición del radar",
+   "texto": "radar 10.12 08:13",
+   "monedas": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "EDEN"
+   ],
+   "url": "https://t.me/LideresCripto/1760"
+  },
   {
    "ts": 1796904365.1243758,
    "tipo": "Señal",
@@ -180,20 +192,6 @@
     "ZEC"
    ],
    "url": "https://t.me/LideresCripto/1725"
-  },
-  {
-   "ts": 1796607544.5423644,
-   "tipo": "Resultados",
-   "texto": "resultados semana 06.12",
-   "monedas": [
-    "ADI",
-    "RYO",
-    "RAIN",
-    "RAVE",
-    "UB",
-    "PUMP"
-   ],
-   "url": "https://t.me/LideresCripto/1724"
   }
  ]
 }
