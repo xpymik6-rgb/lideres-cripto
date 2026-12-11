@@ -1,6 +1,15 @@
 {
- "actualizado": 1797024006.0815861,
+ "actualizado": 1797031217.3814697,
  "avisos": [
+  {
+   "ts": 1797030691.3037786,
+   "tipo": "Señal",
+   "texto": "pump $EVAA",
+   "monedas": [
+    "EVAA"
+   ],
+   "url": "https://t.me/LideresCripto/1769"
+  },
   {
    "ts": 1797023343.0735238,
    "tipo": "Señal",
@@ -181,15 +190,6 @@
     "ZETA"
    ],
    "url": "https://t.me/LideresCripto/1738"
-  },
-  {
-   "ts": 1796706352.9243546,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $BTC",
-   "monedas": [
-    "BTC"
-   ],
-   "url": "https://t.me/LideresCripto/1736"
   }
  ]
 }
