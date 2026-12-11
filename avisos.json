@@ -1,6 +1,20 @@
 {
- "actualizado": 1796952011.765529,
+ "actualizado": 1796995212.2073686,
  "avisos": [
+  {
+   "ts": 1796994849.6981323,
+   "tipo": "Edición del radar",
+   "texto": "radar 11.12 08:14",
+   "monedas": [
+    "HYPE",
+    "BTC",
+    "ZEC",
+    "AT",
+    "EDEN",
+    "ZETA"
+   ],
+   "url": "https://t.me/LideresCripto/1766"
+  },
   {
    "ts": 1796949187.5462842,
    "tipo": "Noticias",
@@ -174,15 +188,6 @@
    "texto": "noticias 07.12 19:36",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1735"
-  },
-  {
-   "ts": 1796677744.8901873,
-   "tipo": "Señal",
-   "texto": "historia ETH",
-   "monedas": [
-    "ETH"
-   ],
-   "url": "https://t.me/LideresCripto/1734"
   }
  ]
 }
