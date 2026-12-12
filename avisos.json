@@ -1,6 +1,13 @@
 {
- "actualizado": 1797081608.8252068,
+ "actualizado": 1797092415.7687557,
  "avisos": [
+  {
+   "ts": 1797091929.624266,
+   "tipo": "Guía",
+   "texto": "cómo guardar tus criptos",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1776"
+  },
   {
    "ts": 1797081025.7988877,
    "tipo": "Edición del radar",
@@ -185,15 +192,6 @@
     "EDEN"
    ],
    "url": "https://t.me/LideresCripto/1746"
-  },
-  {
-   "ts": 1796807165.1730127,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $ETH",
-   "monedas": [
-    "ETH"
-   ],
-   "url": "https://t.me/LideresCripto/1744"
   }
  ]
 }
