@@ -1,6 +1,13 @@
 {
- "actualizado": 1797031217.3814697,
+ "actualizado": 1797038415.3656256,
  "avisos": [
+  {
+   "ts": 1797036112.3778784,
+   "tipo": "Noticias",
+   "texto": "noticias 11.12 19:41",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1770"
+  },
   {
    "ts": 1797030691.3037786,
    "tipo": "Señal",
@@ -181,15 +188,6 @@
     "STRK"
    ],
    "url": "https://t.me/LideresCripto/1739"
-  },
-  {
-   "ts": 1796706654.152775,
-   "tipo": "Señal",
-   "texto": "pump $ZETA",
-   "monedas": [
-    "ZETA"
-   ],
-   "url": "https://t.me/LideresCripto/1738"
   }
  ]
 }
