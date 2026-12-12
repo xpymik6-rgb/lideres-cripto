@@ -1,6 +1,15 @@
 {
- "actualizado": 1797052819.1796536,
+ "actualizado": 1797067220.4815786,
  "avisos": [
+  {
+   "ts": 1797066916.4221485,
+   "tipo": "Señal",
+   "texto": "pump $RIVER",
+   "monedas": [
+    "RIVER"
+   ],
+   "url": "https://t.me/LideresCripto/1772"
+  },
   {
    "ts": 1797050094.3015478,
    "tipo": "Señal",
@@ -177,13 +186,6 @@
     "ETH"
    ],
    "url": "https://t.me/LideresCripto/1742"
-  },
-  {
-   "ts": 1796745740.1450887,
-   "tipo": "Guía",
-   "texto": "spot o apalancamiento",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1741"
   }
  ]
 }
