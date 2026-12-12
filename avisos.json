@@ -1,6 +1,15 @@
 {
- "actualizado": 1797092415.7687557,
+ "actualizado": 1797110407.1587224,
  "avisos": [
+  {
+   "ts": 1797109744.0257397,
+   "tipo": "Señal",
+   "texto": "historia BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1777"
+  },
   {
    "ts": 1797091929.624266,
    "tipo": "Guía",
@@ -183,15 +192,6 @@
     "ZETA"
    ],
    "url": "https://t.me/LideresCripto/1747"
-  },
-  {
-   "ts": 1796813476.021705,
-   "tipo": "Señal",
-   "texto": "pump $EDEN",
-   "monedas": [
-    "EDEN"
-   ],
-   "url": "https://t.me/LideresCripto/1746"
   }
  ]
 }
