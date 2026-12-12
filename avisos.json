@@ -1,6 +1,15 @@
 {
- "actualizado": 1797067220.4815786,
+ "actualizado": 1797074409.004913,
  "avisos": [
+  {
+   "ts": 1797071062.4643295,
+   "tipo": "Señal",
+   "texto": "pump $BTW",
+   "monedas": [
+    "BTW"
+   ],
+   "url": "https://t.me/LideresCripto/1773"
+  },
   {
    "ts": 1797066916.4221485,
    "tipo": "Señal",
@@ -177,15 +186,6 @@
    "texto": "noticias 08.12 19:42",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1743"
-  },
-  {
-   "ts": 1796764150.523809,
-   "tipo": "Señal",
-   "texto": "historia ETH",
-   "monedas": [
-    "ETH"
-   ],
-   "url": "https://t.me/LideresCripto/1742"
   }
  ]
 }
