@@ -1,6 +1,15 @@
 {
- "actualizado": 1797196813.270735,
+ "actualizado": 1797204006.5536587,
  "avisos": [
+  {
+   "ts": 1797203403.5992172,
+   "tipo": "Resultados",
+   "texto": "análisis ETH",
+   "monedas": [
+    "ETH"
+   ],
+   "url": "https://t.me/LideresCripto/1785"
+  },
   {
    "ts": 1797196451.1335275,
    "tipo": "Señal",
@@ -186,15 +195,6 @@
     "EDEN"
    ],
    "url": "https://t.me/LideresCripto/1760"
-  },
-  {
-   "ts": 1796904365.1243758,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $BTC",
-   "monedas": [
-    "BTC"
-   ],
-   "url": "https://t.me/LideresCripto/1758"
   }
  ]
 }
