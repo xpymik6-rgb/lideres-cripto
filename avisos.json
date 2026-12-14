@@ -1,6 +1,13 @@
 {
- "actualizado": 1797254406.428697,
+ "actualizado": 1797265210.4321432,
  "avisos": [
+  {
+   "ts": 1797264487.4622943,
+   "tipo": "Guía",
+   "texto": "por qué solo te muestran las ganadas",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1795"
+  },
   {
    "ts": 1797254064.2968047,
    "tipo": "Edición del radar",
@@ -181,20 +188,6 @@
     "BTC"
    ],
    "url": "https://t.me/LideresCripto/1768"
-  },
-  {
-   "ts": 1796994849.6981323,
-   "tipo": "Edición del radar",
-   "texto": "radar 11.12 08:14",
-   "monedas": [
-    "HYPE",
-    "BTC",
-    "ZEC",
-    "AT",
-    "EDEN",
-    "ZETA"
-   ],
-   "url": "https://t.me/LideresCripto/1766"
   }
  ]
 }
