@@ -1,6 +1,13 @@
 {
- "actualizado": 1797204006.5536587,
+ "actualizado": 1797211205.0616436,
  "avisos": [
+  {
+   "ts": 1797208639.8343813,
+   "tipo": "Noticias",
+   "texto": "noticias 13.12 19:37",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1787"
+  },
   {
    "ts": 1797203403.5992172,
    "tipo": "Resultados",
@@ -183,18 +190,6 @@
    "texto": "por qué el precio de liquidación importa",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1762"
-  },
-  {
-   "ts": 1796908388.7321572,
-   "tipo": "Edición del radar",
-   "texto": "radar 10.12 08:13",
-   "monedas": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "EDEN"
-   ],
-   "url": "https://t.me/LideresCripto/1760"
   }
  ]
 }
