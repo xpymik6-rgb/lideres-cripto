@@ -1,6 +1,15 @@
 {
- "actualizado": 1797268817.898822,
+ "actualizado": 1797283204.1727488,
  "avisos": [
+  {
+   "ts": 1797282381.286163,
+   "tipo": "Señal",
+   "texto": "historia BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1797"
+  },
   {
    "ts": 1797268154.9497268,
    "tipo": "Resultados",
@@ -180,15 +189,6 @@
    "texto": "noticias 11.12 19:41",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1770"
-  },
-  {
-   "ts": 1797030691.3037786,
-   "tipo": "Señal",
-   "texto": "pump $EVAA",
-   "monedas": [
-    "EVAA"
-   ],
-   "url": "https://t.me/LideresCripto/1769"
   }
  ]
 }
