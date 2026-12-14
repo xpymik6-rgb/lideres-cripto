@@ -1,6 +1,17 @@
 {
- "actualizado": 1797211205.0616436,
+ "actualizado": 1797214812.223771,
  "avisos": [
+  {
+   "ts": 1797211867.876623,
+   "tipo": "Resultados",
+   "texto": "resultados semana 13.12",
+   "monedas": [
+    "CRO",
+    "ZRO",
+    "JMDT"
+   ],
+   "url": "https://t.me/LideresCripto/1788"
+  },
   {
    "ts": 1797208639.8343813,
    "tipo": "Noticias",
@@ -183,13 +194,6 @@
     "SOL"
    ],
    "url": "https://t.me/LideresCripto/1763"
-  },
-  {
-   "ts": 1796918898.9559653,
-   "tipo": "Guía",
-   "texto": "por qué el precio de liquidación importa",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1762"
   }
  ]
 }
