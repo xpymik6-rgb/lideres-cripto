@@ -1,6 +1,15 @@
 {
- "actualizado": 1797214812.223771,
+ "actualizado": 1797240013.539894,
  "avisos": [
+  {
+   "ts": 1797239135.4308121,
+   "tipo": "Señal",
+   "texto": "acuerdo de líderes $BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1789"
+  },
   {
    "ts": 1797211867.876623,
    "tipo": "Resultados",
@@ -181,19 +190,6 @@
     "BTC"
    ],
    "url": "https://t.me/LideresCripto/1764"
-  },
-  {
-   "ts": 1796922186.271707,
-   "tipo": "Resultados",
-   "texto": "vitrina Pro 10.12",
-   "monedas": [
-    "ZEC",
-    "BTC",
-    "ETH",
-    "HYPE",
-    "SOL"
-   ],
-   "url": "https://t.me/LideresCripto/1763"
   }
  ]
 }
