@@ -1,6 +1,16 @@
 {
- "actualizado": 1797265210.4321432,
+ "actualizado": 1797268817.898822,
  "avisos": [
+  {
+   "ts": 1797268154.9497268,
+   "tipo": "Resultados",
+   "texto": "vitrina Pro 14.12",
+   "monedas": [
+    "BTC",
+    "ETH"
+   ],
+   "url": "https://t.me/LideresCripto/1796"
+  },
   {
    "ts": 1797264487.4622943,
    "tipo": "Guía",
@@ -179,15 +189,6 @@
     "EVAA"
    ],
    "url": "https://t.me/LideresCripto/1769"
-  },
-  {
-   "ts": 1797023343.0735238,
-   "tipo": "Señal",
-   "texto": "historia BTC",
-   "monedas": [
-    "BTC"
-   ],
-   "url": "https://t.me/LideresCripto/1768"
   }
  ]
 }
