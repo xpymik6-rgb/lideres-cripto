@@ -1,6 +1,13 @@
 {
- "actualizado": 1797283204.1727488,
+ "actualizado": 1797297619.7390442,
  "avisos": [
+  {
+   "ts": 1797294794.64731,
+   "tipo": "Noticias",
+   "texto": "noticias 14.12 19:33",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1798"
+  },
   {
    "ts": 1797282381.286163,
    "tipo": "Señal",
@@ -182,13 +189,6 @@
     "EDEN"
    ],
    "url": "https://t.me/LideresCripto/1771"
-  },
-  {
-   "ts": 1797036112.3778784,
-   "tipo": "Noticias",
-   "texto": "noticias 11.12 19:41",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1770"
   }
  ]
 }
