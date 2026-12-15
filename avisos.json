@@ -1,6 +1,15 @@
 {
- "actualizado": 1797297619.7390442,
+ "actualizado": 1797322818.8715544,
  "avisos": [
+  {
+   "ts": 1797321923.436363,
+   "tipo": "Señal",
+   "texto": "acuerdo de líderes $HYPE",
+   "monedas": [
+    "HYPE"
+   ],
+   "url": "https://t.me/LideresCripto/1799"
+  },
   {
    "ts": 1797294794.64731,
    "tipo": "Noticias",
@@ -180,15 +189,6 @@
     "RIVER"
    ],
    "url": "https://t.me/LideresCripto/1772"
-  },
-  {
-   "ts": 1797050094.3015478,
-   "tipo": "Señal",
-   "texto": "pump $EDEN",
-   "monedas": [
-    "EDEN"
-   ],
-   "url": "https://t.me/LideresCripto/1771"
   }
  ]
 }
