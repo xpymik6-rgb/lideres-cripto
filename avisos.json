@@ -1,6 +1,15 @@
 {
- "actualizado": 1797322818.8715544,
+ "actualizado": 1797337212.2814329,
  "avisos": [
+  {
+   "ts": 1797336404.2170966,
+   "tipo": "Señal",
+   "texto": "pump $EDEN",
+   "monedas": [
+    "EDEN"
+   ],
+   "url": "https://t.me/LideresCripto/1801"
+  },
   {
    "ts": 1797321923.436363,
    "tipo": "Señal",
@@ -180,15 +189,6 @@
     "BTW"
    ],
    "url": "https://t.me/LideresCripto/1773"
-  },
-  {
-   "ts": 1797066916.4221485,
-   "tipo": "Señal",
-   "texto": "pump $RIVER",
-   "monedas": [
-    "RIVER"
-   ],
-   "url": "https://t.me/LideresCripto/1772"
   }
  ]
 }
