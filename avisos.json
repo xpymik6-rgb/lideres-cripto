@@ -1,6 +1,22 @@
 {
- "actualizado": 1797427218.9300785,
+ "actualizado": 1797438004.7726777,
  "avisos": [
+  {
+   "ts": 1797437342.3617156,
+   "tipo": "Guía",
+   "texto": "qué mira el radar y qué no",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1814"
+  },
+  {
+   "ts": 1797437143.9350507,
+   "tipo": "Señal",
+   "texto": "acuerdo de líderes $ETH",
+   "monedas": [
+    "ETH"
+   ],
+   "url": "https://t.me/LideresCripto/1812"
+  },
   {
    "ts": 1797426856.2930565,
    "tipo": "Edición del radar",
@@ -169,31 +185,6 @@
     "BTC"
    ],
    "url": "https://t.me/LideresCripto/1784"
-  },
-  {
-   "ts": 1797177927.692961,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $ETH",
-   "monedas": [
-    "ETH"
-   ],
-   "url": "https://t.me/LideresCripto/1782"
-  },
-  {
-   "ts": 1797167059.002485,
-   "tipo": "Edición del radar",
-   "texto": "radar 13.12 08:04",
-   "monedas": [
-    "BTC",
-    "HYPE",
-    "ETH",
-    "PEPE",
-    "EDEN",
-    "BTW",
-    "ALGO",
-    "ENA"
-   ],
-   "url": "https://t.me/LideresCripto/1779"
   }
  ]
 }
