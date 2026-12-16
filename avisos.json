@@ -1,6 +1,13 @@
 {
- "actualizado": 1797369617.8867466,
+ "actualizado": 1797384011.214103,
  "avisos": [
+  {
+   "ts": 1797381382.9413376,
+   "tipo": "Noticias",
+   "texto": "noticias 15.12 19:36",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1808"
+  },
   {
    "ts": 1797368894.8480487,
    "tipo": "Señal",
@@ -179,13 +186,6 @@
     "BTC"
    ],
    "url": "https://t.me/LideresCripto/1777"
-  },
-  {
-   "ts": 1797091929.624266,
-   "tipo": "Guía",
-   "texto": "cómo guardar tus criptos",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1776"
   }
  ]
 }
