@@ -1,6 +1,15 @@
 {
- "actualizado": 1797438004.7726777,
+ "actualizado": 1797456007.4717214,
  "avisos": [
+  {
+   "ts": 1797455464.9875305,
+   "tipo": "Señal",
+   "texto": "historia BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1815"
+  },
   {
    "ts": 1797437342.3617156,
    "tipo": "Guía",
@@ -176,15 +185,6 @@
     "ETH"
    ],
    "url": "https://t.me/LideresCripto/1785"
-  },
-  {
-   "ts": 1797196451.1335275,
-   "tipo": "Señal",
-   "texto": "historia BTC",
-   "monedas": [
-    "BTC"
-   ],
-   "url": "https://t.me/LideresCripto/1784"
   }
  ]
 }
