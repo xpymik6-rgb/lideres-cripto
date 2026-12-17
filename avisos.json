@@ -1,6 +1,15 @@
 {
- "actualizado": 1797470413.9880674,
+ "actualizado": 1797484816.2631123,
  "avisos": [
+  {
+   "ts": 1797483951.0572467,
+   "tipo": "Señal",
+   "texto": "acuerdo de líderes $BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1819"
+  },
   {
    "ts": 1797468009.688537,
    "tipo": "Noticias",
@@ -176,13 +185,6 @@
     "JMDT"
    ],
    "url": "https://t.me/LideresCripto/1788"
-  },
-  {
-   "ts": 1797208639.8343813,
-   "tipo": "Noticias",
-   "texto": "noticias 13.12 19:37",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1787"
   }
  ]
 }
