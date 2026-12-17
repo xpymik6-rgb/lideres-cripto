@@ -1,6 +1,15 @@
 {
- "actualizado": 1797528015.2040045,
+ "actualizado": 1797542407.0597134,
  "avisos": [
+  {
+   "ts": 1797541263.40793,
+   "tipo": "Señal",
+   "texto": "historia HYPE",
+   "monedas": [
+    "HYPE"
+   ],
+   "url": "https://t.me/LideresCripto/1823"
+  },
   {
    "ts": 1797527052.2546384,
    "tipo": "Resultados",
@@ -180,15 +189,6 @@
     "WLFI"
    ],
    "url": "https://t.me/LideresCripto/1792"
-  },
-  {
-   "ts": 1797253553.0774286,
-   "tipo": "Señal",
-   "texto": "pump $INIT",
-   "monedas": [
-    "INIT"
-   ],
-   "url": "https://t.me/LideresCripto/1791"
   }
  ]
 }
