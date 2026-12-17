@@ -1,6 +1,18 @@
 {
- "actualizado": 1797484816.2631123,
+ "actualizado": 1797513618.3250754,
  "avisos": [
+  {
+   "ts": 1797513074.9862912,
+   "tipo": "Edición del radar",
+   "texto": "radar 17.12 08:11",
+   "monedas": [
+    "BTC",
+    "ETH",
+    "HYPE",
+    "NOT"
+   ],
+   "url": "https://t.me/LideresCripto/1820"
+  },
   {
    "ts": 1797483951.0572467,
    "tipo": "Señal",
@@ -174,17 +186,6 @@
     "BTC"
    ],
    "url": "https://t.me/LideresCripto/1789"
-  },
-  {
-   "ts": 1797211867.876623,
-   "tipo": "Resultados",
-   "texto": "resultados semana 13.12",
-   "monedas": [
-    "CRO",
-    "ZRO",
-    "JMDT"
-   ],
-   "url": "https://t.me/LideresCripto/1788"
   }
  ]
 }
