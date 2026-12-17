@@ -1,6 +1,13 @@
 {
- "actualizado": 1797456007.4717214,
+ "actualizado": 1797470413.9880674,
  "avisos": [
+  {
+   "ts": 1797468009.688537,
+   "tipo": "Noticias",
+   "texto": "noticias 16.12 19:40",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1818"
+  },
   {
    "ts": 1797455464.9875305,
    "tipo": "Señal",
@@ -176,15 +183,6 @@
    "texto": "noticias 13.12 19:37",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1787"
-  },
-  {
-   "ts": 1797203403.5992172,
-   "tipo": "Resultados",
-   "texto": "análisis ETH",
-   "monedas": [
-    "ETH"
-   ],
-   "url": "https://t.me/LideresCripto/1785"
   }
  ]
 }
