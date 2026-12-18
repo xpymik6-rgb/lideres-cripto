@@ -1,6 +1,15 @@
 {
- "actualizado": 1797614413.9011958,
+ "actualizado": 1797628822.1283681,
  "avisos": [
+  {
+   "ts": 1797628098.9335053,
+   "tipo": "Señal",
+   "texto": "historia BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1832"
+  },
   {
    "ts": 1797611065.2942524,
    "tipo": "Señal",
@@ -179,15 +188,6 @@
     "EDEN"
    ],
    "url": "https://t.me/LideresCripto/1801"
-  },
-  {
-   "ts": 1797321923.436363,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $HYPE",
-   "monedas": [
-    "HYPE"
-   ],
-   "url": "https://t.me/LideresCripto/1799"
   }
  ]
 }
