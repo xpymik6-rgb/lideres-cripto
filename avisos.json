@@ -1,6 +1,15 @@
 {
- "actualizado": 1797628822.1283681,
+ "actualizado": 1797632409.2760003,
  "avisos": [
+  {
+   "ts": 1797631008.5796432,
+   "tipo": "Señal",
+   "texto": "liquidaciones $ETH",
+   "monedas": [
+    "ETH"
+   ],
+   "url": "https://t.me/LideresCripto/1833"
+  },
   {
    "ts": 1797628098.9335053,
    "tipo": "Señal",
@@ -179,15 +188,6 @@
     "EDEN"
    ],
    "url": "https://t.me/LideresCripto/1802"
-  },
-  {
-   "ts": 1797336404.2170966,
-   "tipo": "Señal",
-   "texto": "pump $EDEN",
-   "monedas": [
-    "EDEN"
-   ],
-   "url": "https://t.me/LideresCripto/1801"
   }
  ]
 }
