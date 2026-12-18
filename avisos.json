@@ -1,6 +1,22 @@
 {
- "actualizado": 1797542407.0597134,
+ "actualizado": 1797556812.8144906,
  "avisos": [
+  {
+   "ts": 1797554227.985966,
+   "tipo": "Noticias",
+   "texto": "noticias 17.12 19:37",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1825"
+  },
+  {
+   "ts": 1797553816.7083426,
+   "tipo": "Señal",
+   "texto": "liquidaciones $MNT",
+   "monedas": [
+    "MNT"
+   ],
+   "url": "https://t.me/LideresCripto/1824"
+  },
   {
    "ts": 1797541263.40793,
    "tipo": "Señal",
@@ -170,25 +186,6 @@
     "ETH"
    ],
    "url": "https://t.me/LideresCripto/1796"
-  },
-  {
-   "ts": 1797264487.4622943,
-   "tipo": "Guía",
-   "texto": "por qué solo te muestran las ganadas",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1795"
-  },
-  {
-   "ts": 1797254064.2968047,
-   "tipo": "Edición del radar",
-   "texto": "radar 14.12 08:14",
-   "monedas": [
-    "BTC",
-    "ETH",
-    "INIT",
-    "WLFI"
-   ],
-   "url": "https://t.me/LideresCripto/1792"
   }
  ]
 }
