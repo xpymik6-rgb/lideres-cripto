@@ -1,6 +1,24 @@
 {
- "actualizado": 1797643211.4934692,
+ "actualizado": 1797672019.7162998,
  "avisos": [
+  {
+   "ts": 1797671139.876567,
+   "tipo": "Señal",
+   "texto": "tres confirmaciones $SOL",
+   "monedas": [
+    "SOL"
+   ],
+   "url": "https://t.me/LideresCripto/1837"
+  },
+  {
+   "ts": 1797671139.0076778,
+   "tipo": "Señal",
+   "texto": "acuerdo de líderes $BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1835"
+  },
   {
    "ts": 1797640685.952937,
    "tipo": "Noticias",
@@ -167,22 +185,6 @@
     "POWER"
    ],
    "url": "https://t.me/LideresCripto/1809"
-  },
-  {
-   "ts": 1797381382.9413376,
-   "tipo": "Noticias",
-   "texto": "noticias 15.12 19:36",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1808"
-  },
-  {
-   "ts": 1797368894.8480487,
-   "tipo": "Señal",
-   "texto": "historia BTC",
-   "monedas": [
-    "BTC"
-   ],
-   "url": "https://t.me/LideresCripto/1807"
   }
  ]
 }
