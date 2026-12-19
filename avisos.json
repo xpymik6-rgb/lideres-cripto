@@ -1,6 +1,18 @@
 {
- "actualizado": 1797672019.7162998,
+ "actualizado": 1797686404.5473015,
  "avisos": [
+  {
+   "ts": 1797685940.2479396,
+   "tipo": "Edición del radar",
+   "texto": "radar 19.12 08:12",
+   "monedas": [
+    "BTC",
+    "ETH",
+    "MMT",
+    "SOL"
+   ],
+   "url": "https://t.me/LideresCripto/1839"
+  },
   {
    "ts": 1797671139.876567,
    "tipo": "Señal",
@@ -176,15 +188,6 @@
     "ZEC"
    ],
    "url": "https://t.me/LideresCripto/1810"
-  },
-  {
-   "ts": 1797415698.4678905,
-   "tipo": "Señal",
-   "texto": "pump $POWER",
-   "monedas": [
-    "POWER"
-   ],
-   "url": "https://t.me/LideresCripto/1809"
   }
  ]
 }
