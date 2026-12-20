@@ -1,6 +1,15 @@
 {
- "actualizado": 1797790807.64735,
+ "actualizado": 1797801609.287942,
  "avisos": [
+  {
+   "ts": 1797800466.46015,
+   "tipo": "Señal",
+   "texto": "historia BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1847"
+  },
   {
    "ts": 1797790689.2447214,
    "tipo": "Señal",
@@ -178,15 +187,6 @@
     "NOT"
    ],
    "url": "https://t.me/LideresCripto/1820"
-  },
-  {
-   "ts": 1797483951.0572467,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $BTC",
-   "monedas": [
-    "BTC"
-   ],
-   "url": "https://t.me/LideresCripto/1819"
   }
  ]
 }
