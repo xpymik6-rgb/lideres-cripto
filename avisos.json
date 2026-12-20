@@ -1,6 +1,20 @@
 {
- "actualizado": 1797729604.2952495,
+ "actualizado": 1797772816.6202018,
  "avisos": [
+  {
+   "ts": 1797772213.3898838,
+   "tipo": "Edición del radar",
+   "texto": "radar 20.12 08:10",
+   "monedas": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "BTW",
+    "INIT",
+    "TRUMP"
+   ],
+   "url": "https://t.me/LideresCripto/1843"
+  },
   {
    "ts": 1797726859.9267032,
    "tipo": "Noticias",
@@ -173,13 +187,6 @@
     "BTC"
    ],
    "url": "https://t.me/LideresCripto/1815"
-  },
-  {
-   "ts": 1797437342.3617156,
-   "tipo": "Guía",
-   "texto": "qué mira el radar y qué no",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1814"
   }
  ]
 }
