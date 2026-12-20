@@ -1,6 +1,13 @@
 {
- "actualizado": 1797715218.1895087,
+ "actualizado": 1797729604.2952495,
  "avisos": [
+  {
+   "ts": 1797726859.9267032,
+   "tipo": "Noticias",
+   "texto": "noticias 19.12 19:34",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1842"
+  },
   {
    "ts": 1797714796.1345558,
    "tipo": "Señal",
@@ -173,15 +180,6 @@
    "texto": "qué mira el radar y qué no",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1814"
-  },
-  {
-   "ts": 1797437143.9350507,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $ETH",
-   "monedas": [
-    "ETH"
-   ],
-   "url": "https://t.me/LideresCripto/1812"
   }
  ]
 }
