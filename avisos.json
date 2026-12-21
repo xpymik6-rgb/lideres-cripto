@@ -1,6 +1,16 @@
 {
- "actualizado": 1797816003.8279462,
+ "actualizado": 1797819610.8954213,
  "avisos": [
+  {
+   "ts": 1797816726.9571674,
+   "tipo": "Resultados",
+   "texto": "resultados semana 20.12",
+   "monedas": [
+    "RYO",
+    "GT"
+   ],
+   "url": "https://t.me/LideresCripto/1851"
+  },
   {
    "ts": 1797813741.0105302,
    "tipo": "Noticias",
@@ -170,15 +180,6 @@
     "MNT"
    ],
    "url": "https://t.me/LideresCripto/1824"
-  },
-  {
-   "ts": 1797541263.40793,
-   "tipo": "Señal",
-   "texto": "historia HYPE",
-   "monedas": [
-    "HYPE"
-   ],
-   "url": "https://t.me/LideresCripto/1823"
   }
  ]
 }
