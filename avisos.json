@@ -1,6 +1,13 @@
 {
- "actualizado": 1797808806.7000687,
+ "actualizado": 1797816003.8279462,
  "avisos": [
+  {
+   "ts": 1797813741.0105302,
+   "tipo": "Noticias",
+   "texto": "noticias 20.12 19:42",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1850"
+  },
   {
    "ts": 1797808083.862765,
    "tipo": "Resultados",
@@ -172,18 +179,6 @@
     "HYPE"
    ],
    "url": "https://t.me/LideresCripto/1823"
-  },
-  {
-   "ts": 1797527052.2546384,
-   "tipo": "Resultados",
-   "texto": "vitrina Pro 17.12",
-   "monedas": [
-    "BTC",
-    "ZEC",
-    "ETH",
-    "HYPE"
-   ],
-   "url": "https://t.me/LideresCripto/1822"
   }
  ]
 }
