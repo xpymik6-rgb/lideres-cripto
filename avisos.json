@@ -1,6 +1,28 @@
 {
- "actualizado": 1797830408.6328769,
+ "actualizado": 1797859207.5903628,
  "avisos": [
+  {
+   "ts": 1797858143.9703784,
+   "tipo": "Edición del radar",
+   "texto": "radar 21.12 08:02",
+   "monedas": [
+    "ETH",
+    "BTC",
+    "HOME",
+    "INIT",
+    "BTW"
+   ],
+   "url": "https://t.me/LideresCripto/1855"
+  },
+  {
+   "ts": 1797857732.629747,
+   "tipo": "Señal",
+   "texto": "pump $HOME",
+   "monedas": [
+    "HOME"
+   ],
+   "url": "https://t.me/LideresCripto/1854"
+  },
   {
    "ts": 1797829556.7492144,
    "tipo": "Señal",
@@ -161,25 +183,6 @@
    "texto": "cuándo no operar",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1830"
-  },
-  {
-   "ts": 1797599166.83217,
-   "tipo": "Edición del radar",
-   "texto": "radar 18.12 08:06",
-   "monedas": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "MNT"
-   ],
-   "url": "https://t.me/LideresCripto/1828"
-  },
-  {
-   "ts": 1797554227.985966,
-   "tipo": "Noticias",
-   "texto": "noticias 17.12 19:37",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1825"
   }
  ]
 }
