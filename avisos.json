@@ -1,6 +1,19 @@
 {
- "actualizado": 1797934804.688089,
+ "actualizado": 1797945609.1352925,
  "avisos": [
+  {
+   "ts": 1797945266.2722259,
+   "tipo": "Edición del radar",
+   "texto": "radar 22.12 08:14",
+   "monedas": [
+    "BTC",
+    "SOL",
+    "ETH",
+    "INIT",
+    "HOME"
+   ],
+   "url": "https://t.me/LideresCripto/1863"
+  },
   {
    "ts": 1797932499.6491442,
    "tipo": "Señal",
@@ -178,15 +191,6 @@
     "SOL"
    ],
    "url": "https://t.me/LideresCripto/1837"
-  },
-  {
-   "ts": 1797671139.0076778,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $BTC",
-   "monedas": [
-    "BTC"
-   ],
-   "url": "https://t.me/LideresCripto/1835"
   }
  ]
 }
