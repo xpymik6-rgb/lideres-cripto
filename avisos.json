@@ -1,6 +1,13 @@
 {
- "actualizado": 1797945609.1352925,
+ "actualizado": 1797956410.8471282,
  "avisos": [
+  {
+   "ts": 1797955508.233251,
+   "tipo": "Guía",
+   "texto": "revisar el contrato",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1865"
+  },
   {
    "ts": 1797945266.2722259,
    "tipo": "Edición del radar",
@@ -182,15 +189,6 @@
     "SOL"
    ],
    "url": "https://t.me/LideresCripto/1839"
-  },
-  {
-   "ts": 1797671139.876567,
-   "tipo": "Señal",
-   "texto": "tres confirmaciones $SOL",
-   "monedas": [
-    "SOL"
-   ],
-   "url": "https://t.me/LideresCripto/1837"
   }
  ]
 }
