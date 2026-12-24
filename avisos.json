@@ -1,6 +1,13 @@
 {
- "actualizado": 1798118415.9803386,
+ "actualizado": 1798129205.3051586,
  "avisos": [
+  {
+   "ts": 1798128783.0248814,
+   "tipo": "Guía",
+   "texto": "cuánto te cuesta entrar",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1885"
+  },
   {
    "ts": 1798117933.2223587,
    "tipo": "Edición del radar",
@@ -181,16 +188,6 @@
     "ETH"
    ],
    "url": "https://t.me/LideresCripto/1852"
-  },
-  {
-   "ts": 1797816726.9571674,
-   "tipo": "Resultados",
-   "texto": "resultados semana 20.12",
-   "monedas": [
-    "RYO",
-    "GT"
-   ],
-   "url": "https://t.me/LideresCripto/1851"
   }
  ]
 }
