@@ -1,6 +1,15 @@
 {
- "actualizado": 1798132813.1261334,
+ "actualizado": 1798147217.0653393,
  "avisos": [
+  {
+   "ts": 1798146133.5433087,
+   "tipo": "Señal",
+   "texto": "historia BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1887"
+  },
   {
    "ts": 1798132090.292929,
    "tipo": "Resultados",
@@ -182,15 +191,6 @@
     "BTW"
    ],
    "url": "https://t.me/LideresCripto/1855"
-  },
-  {
-   "ts": 1797857732.629747,
-   "tipo": "Señal",
-   "texto": "pump $HOME",
-   "monedas": [
-    "HOME"
-   ],
-   "url": "https://t.me/LideresCripto/1854"
   }
  ]
 }
