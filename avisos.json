@@ -1,6 +1,17 @@
 {
- "actualizado": 1798194012.944051,
+ "actualizado": 1798204810.9236526,
  "avisos": [
+  {
+   "ts": 1798204328.2881594,
+   "tipo": "Edición del radar",
+   "texto": "radar 25.12 08:12",
+   "monedas": [
+    "BTC",
+    "ZEC",
+    "ANT"
+   ],
+   "url": "https://t.me/LideresCripto/1891"
+  },
   {
    "ts": 1798193162.2735643,
    "tipo": "Señal",
@@ -174,15 +185,6 @@
    "texto": "noticias 21.12 19:44",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1859"
-  },
-  {
-   "ts": 1797887292.1069694,
-   "tipo": "Señal",
-   "texto": "historia BTC",
-   "monedas": [
-    "BTC"
-   ],
-   "url": "https://t.me/LideresCripto/1858"
   }
  ]
 }
