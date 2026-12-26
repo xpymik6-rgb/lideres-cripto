@@ -1,6 +1,20 @@
 {
- "actualizado": 1798280414.6704493,
+ "actualizado": 1798291202.4345882,
  "avisos": [
+  {
+   "ts": 1798290558.695961,
+   "tipo": "Edición del radar",
+   "texto": "radar 26.12 08:09",
+   "monedas": [
+    "BTC",
+    "SOL",
+    "ZEC",
+    "INIT",
+    "WLD",
+    "XMR"
+   ],
+   "url": "https://t.me/LideresCripto/1897"
+  },
   {
    "ts": 1798279540.7653267,
    "tipo": "Señal",
@@ -172,19 +186,6 @@
    "texto": "revisar el contrato",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1865"
-  },
-  {
-   "ts": 1797945266.2722259,
-   "tipo": "Edición del radar",
-   "texto": "radar 22.12 08:14",
-   "monedas": [
-    "BTC",
-    "SOL",
-    "ETH",
-    "INIT",
-    "HOME"
-   ],
-   "url": "https://t.me/LideresCripto/1863"
   }
  ]
 }
