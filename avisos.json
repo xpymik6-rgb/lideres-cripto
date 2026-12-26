@@ -1,6 +1,15 @@
 {
- "actualizado": 1798305613.7265227,
+ "actualizado": 1798320003.5300453,
  "avisos": [
+  {
+   "ts": 1798319360.7278528,
+   "tipo": "Señal",
+   "texto": "historia HYPE",
+   "monedas": [
+    "HYPE"
+   ],
+   "url": "https://t.me/LideresCripto/1902"
+  },
   {
    "ts": 1798304228.829828,
    "tipo": "Señal",
@@ -179,13 +188,6 @@
     "ZEC"
    ],
    "url": "https://t.me/LideresCripto/1870"
-  },
-  {
-   "ts": 1797986304.5502079,
-   "tipo": "Noticias",
-   "texto": "noticias 22.12 19:38",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1869"
   }
  ]
 }
