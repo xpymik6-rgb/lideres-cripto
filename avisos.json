@@ -1,6 +1,20 @@
 {
- "actualizado": 1798334410.0637236,
+ "actualizado": 1798377607.7506573,
  "avisos": [
+  {
+   "ts": 1798376904.6418288,
+   "tipo": "Edición del radar",
+   "texto": "radar 27.12 08:08",
+   "monedas": [
+    "BTC",
+    "HYPE",
+    "ZEC",
+    "INIT",
+    "BTW",
+    "TAO"
+   ],
+   "url": "https://t.me/LideresCripto/1904"
+  },
   {
    "ts": 1798331604.9792354,
    "tipo": "Noticias",
@@ -177,15 +191,6 @@
     "INIT"
    ],
    "url": "https://t.me/LideresCripto/1874"
-  },
-  {
-   "ts": 1798002374.5575318,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $ETH",
-   "monedas": [
-    "ETH"
-   ],
-   "url": "https://t.me/LideresCripto/1872"
   }
  ]
 }
