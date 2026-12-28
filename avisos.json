@@ -1,6 +1,13 @@
 {
- "actualizado": 1798464011.167708,
+ "actualizado": 1798474811.2889204,
  "avisos": [
+  {
+   "ts": 1798473968.8640103,
+   "tipo": "Guía",
+   "texto": "qué es el funding",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1917"
+  },
   {
    "ts": 1798463048.1890092,
    "tipo": "Edición del radar",
@@ -184,13 +191,6 @@
     "ZEC"
    ],
    "url": "https://t.me/LideresCripto/1889"
-  },
-  {
-   "ts": 1798159099.6287806,
-   "tipo": "Noticias",
-   "texto": "noticias 24.12 19:38",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1888"
   }
  ]
 }
