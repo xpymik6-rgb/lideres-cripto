@@ -1,6 +1,20 @@
 {
- "actualizado": 1798420807.259663,
+ "actualizado": 1798424414.0024123,
  "avisos": [
+  {
+   "ts": 1798421469.9200227,
+   "tipo": "Resultados",
+   "texto": "resultados semana 27.12",
+   "monedas": [
+    "GOHOME",
+    "SHOW",
+    "MAGMA",
+    "SUI",
+    "SMART",
+    "ENA"
+   ],
+   "url": "https://t.me/LideresCripto/1910"
+  },
   {
    "ts": 1798418423.2722974,
    "tipo": "Noticias",
@@ -178,15 +192,6 @@
     "ANT"
    ],
    "url": "https://t.me/LideresCripto/1883"
-  },
-  {
-   "ts": 1798103173.2440681,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $BTC",
-   "monedas": [
-    "BTC"
-   ],
-   "url": "https://t.me/LideresCripto/1881"
   }
  ]
 }
