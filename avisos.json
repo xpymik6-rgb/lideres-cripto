@@ -1,6 +1,15 @@
 {
- "actualizado": 1798442415.579528,
+ "actualizado": 1798456811.3984869,
  "avisos": [
+  {
+   "ts": 1798456325.2660534,
+   "tipo": "Señal",
+   "texto": "pump $HOME",
+   "monedas": [
+    "HOME"
+   ],
+   "url": "https://t.me/LideresCripto/1914"
+  },
   {
    "ts": 1798441243.4216917,
    "tipo": "Señal",
@@ -178,18 +187,6 @@
     "BTC"
    ],
    "url": "https://t.me/LideresCripto/1887"
-  },
-  {
-   "ts": 1798132090.292929,
-   "tipo": "Resultados",
-   "texto": "vitrina Pro 24.12",
-   "monedas": [
-    "BTC",
-    "ETH",
-    "ZEC",
-    "ANT"
-   ],
-   "url": "https://t.me/LideresCripto/1886"
   }
  ]
 }
