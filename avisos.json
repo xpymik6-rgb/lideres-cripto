@@ -1,6 +1,18 @@
 {
- "actualizado": 1798474811.2889204,
+ "actualizado": 1798478418.6502247,
  "avisos": [
+  {
+   "ts": 1798477996.6221237,
+   "tipo": "Resultados",
+   "texto": "vitrina Pro 28.12",
+   "monedas": [
+    "ZEC",
+    "BTC",
+    "ETH",
+    "MAGMA"
+   ],
+   "url": "https://t.me/LideresCripto/1918"
+  },
   {
    "ts": 1798473968.8640103,
    "tipo": "Guía",
@@ -182,15 +194,6 @@
     "ANT"
    ],
    "url": "https://t.me/LideresCripto/1891"
-  },
-  {
-   "ts": 1798193162.2735643,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $ZEC",
-   "monedas": [
-    "ZEC"
-   ],
-   "url": "https://t.me/LideresCripto/1889"
   }
  ]
 }
