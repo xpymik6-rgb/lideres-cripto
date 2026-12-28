@@ -1,6 +1,15 @@
 {
- "actualizado": 1798428003.5719035,
+ "actualizado": 1798442415.579528,
  "avisos": [
+  {
+   "ts": 1798441243.4216917,
+   "tipo": "Señal",
+   "texto": "pump $MAGMA",
+   "monedas": [
+    "MAGMA"
+   ],
+   "url": "https://t.me/LideresCripto/1913"
+  },
   {
    "ts": 1798427186.3539858,
    "tipo": "Señal",
@@ -181,13 +190,6 @@
     "ANT"
    ],
    "url": "https://t.me/LideresCripto/1886"
-  },
-  {
-   "ts": 1798128783.0248814,
-   "tipo": "Guía",
-   "texto": "cuánto te cuesta entrar",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1885"
   }
  ]
 }
