@@ -1,6 +1,15 @@
 {
- "actualizado": 1798521615.3578336,
+ "actualizado": 1798525221.8829045,
  "avisos": [
+  {
+   "ts": 1798524331.274902,
+   "tipo": "Señal",
+   "texto": "acuerdo de líderes $BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1923"
+  },
   {
    "ts": 1798520725.8039663,
    "tipo": "Señal",
@@ -183,15 +192,6 @@
     "XMR"
    ],
    "url": "https://t.me/LideresCripto/1897"
-  },
-  {
-   "ts": 1798279540.7653267,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $BTC",
-   "monedas": [
-    "BTC"
-   ],
-   "url": "https://t.me/LideresCripto/1895"
   }
  ]
 }
