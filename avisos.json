@@ -1,6 +1,13 @@
 {
- "actualizado": 1798640406.1792526,
+ "actualizado": 1798647609.8590627,
  "avisos": [
+  {
+   "ts": 1798646826.2744124,
+   "tipo": "Guía",
+   "texto": "qué es el interés abierto",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1934"
+  },
   {
    "ts": 1798638776.9906282,
    "tipo": "Señal",
@@ -184,15 +191,6 @@
     "BTC"
    ],
    "url": "https://t.me/LideresCripto/1907"
-  },
-  {
-   "ts": 1798406043.9939013,
-   "tipo": "Señal",
-   "texto": "historia BTC",
-   "monedas": [
-    "BTC"
-   ],
-   "url": "https://t.me/LideresCripto/1906"
   }
  ]
 }
