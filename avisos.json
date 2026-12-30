@@ -1,6 +1,15 @@
 {
- "actualizado": 1798636819.3463275,
+ "actualizado": 1798640406.1792526,
  "avisos": [
+  {
+   "ts": 1798638776.9906282,
+   "tipo": "Señal",
+   "texto": "pump $MAGMA",
+   "monedas": [
+    "MAGMA"
+   ],
+   "url": "https://t.me/LideresCripto/1933"
+  },
   {
    "ts": 1798636336.2734752,
    "tipo": "Edición del radar",
@@ -184,20 +193,6 @@
     "BTC"
    ],
    "url": "https://t.me/LideresCripto/1906"
-  },
-  {
-   "ts": 1798376904.6418288,
-   "tipo": "Edición del radar",
-   "texto": "radar 27.12 08:08",
-   "monedas": [
-    "BTC",
-    "HYPE",
-    "ZEC",
-    "INIT",
-    "BTW",
-    "TAO"
-   ],
-   "url": "https://t.me/LideresCripto/1904"
   }
  ]
 }
