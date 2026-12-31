@@ -1,6 +1,15 @@
 {
- "actualizado": 1798737604.767566,
+ "actualizado": 1798752018.7385406,
  "avisos": [
+  {
+   "ts": 1798751113.7990377,
+   "tipo": "Señal",
+   "texto": "historia ZEC",
+   "monedas": [
+    "ZEC"
+   ],
+   "url": "https://t.me/LideresCripto/1946"
+  },
   {
    "ts": 1798736701.9428706,
    "tipo": "Resultados",
@@ -179,19 +188,6 @@
    "texto": "qué es el funding",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1917"
-  },
-  {
-   "ts": 1798463048.1890092,
-   "tipo": "Edición del radar",
-   "texto": "radar 28.12 08:04",
-   "monedas": [
-    "BTC",
-    "PUMP",
-    "ETH",
-    "HOME",
-    "MAGMA"
-   ],
-   "url": "https://t.me/LideresCripto/1915"
   }
  ]
 }
