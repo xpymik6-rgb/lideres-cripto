@@ -1,6 +1,19 @@
 {
- "actualizado": 1798723215.898635,
+ "actualizado": 1798737604.767566,
  "avisos": [
+  {
+   "ts": 1798736701.9428706,
+   "tipo": "Resultados",
+   "texto": "vitrina Pro 31.12",
+   "monedas": [
+    "BTC",
+    "ETH",
+    "MAGMA",
+    "ZEC",
+    "HYPE"
+   ],
+   "url": "https://t.me/LideresCripto/1945"
+  },
   {
    "ts": 1798722192.8344407,
    "tipo": "Edición del radar",
@@ -179,15 +192,6 @@
     "MAGMA"
    ],
    "url": "https://t.me/LideresCripto/1915"
-  },
-  {
-   "ts": 1798456325.2660534,
-   "tipo": "Señal",
-   "texto": "pump $HOME",
-   "monedas": [
-    "HOME"
-   ],
-   "url": "https://t.me/LideresCripto/1914"
   }
  ]
 }
