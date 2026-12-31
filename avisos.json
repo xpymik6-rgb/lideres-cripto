@@ -1,6 +1,17 @@
 {
- "actualizado": 1798694420.1002889,
+ "actualizado": 1798723215.898635,
  "avisos": [
+  {
+   "ts": 1798722192.8344407,
+   "tipo": "Edición del radar",
+   "texto": "radar 31.12 08:03",
+   "monedas": [
+    "BTC",
+    "ETH",
+    "MAGMA"
+   ],
+   "url": "https://t.me/LideresCripto/1942"
+  },
   {
    "ts": 1798693533.822998,
    "tipo": "Señal",
@@ -177,15 +188,6 @@
     "HOME"
    ],
    "url": "https://t.me/LideresCripto/1914"
-  },
-  {
-   "ts": 1798441243.4216917,
-   "tipo": "Señal",
-   "texto": "pump $MAGMA",
-   "monedas": [
-    "MAGMA"
-   ],
-   "url": "https://t.me/LideresCripto/1913"
   }
  ]
 }
