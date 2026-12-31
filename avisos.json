@@ -1,6 +1,24 @@
 {
- "actualizado": 1798680012.4054775,
+ "actualizado": 1798694420.1002889,
  "avisos": [
+  {
+   "ts": 1798693533.822998,
+   "tipo": "Señal",
+   "texto": "acuerdo de líderes $ZEC",
+   "monedas": [
+    "ZEC"
+   ],
+   "url": "https://t.me/LideresCripto/1940"
+  },
+  {
+   "ts": 1798693346.45562,
+   "tipo": "Señal",
+   "texto": "$25.0 M en USDT salen de Bybit",
+   "monedas": [
+    "USDT"
+   ],
+   "url": "https://t.me/LideresCripto/1939"
+  },
   {
    "ts": 1798677849.1283672,
    "tipo": "Noticias",
@@ -168,29 +186,6 @@
     "MAGMA"
    ],
    "url": "https://t.me/LideresCripto/1913"
-  },
-  {
-   "ts": 1798427186.3539858,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $ETH",
-   "monedas": [
-    "ETH"
-   ],
-   "url": "https://t.me/LideresCripto/1911"
-  },
-  {
-   "ts": 1798421469.9200227,
-   "tipo": "Resultados",
-   "texto": "resultados semana 27.12",
-   "monedas": [
-    "GOHOME",
-    "SHOW",
-    "MAGMA",
-    "SUI",
-    "SMART",
-    "ENA"
-   ],
-   "url": "https://t.me/LideresCripto/1910"
   }
  ]
 }
