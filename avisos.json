@@ -1,6 +1,13 @@
 {
- "actualizado": 1798665606.4181826,
+ "actualizado": 1798680012.4054775,
  "avisos": [
+  {
+   "ts": 1798677849.1283672,
+   "tipo": "Noticias",
+   "texto": "noticias 30.12 19:44",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1938"
+  },
   {
    "ts": 1798665003.1159198,
    "tipo": "Señal",
@@ -184,13 +191,6 @@
     "ENA"
    ],
    "url": "https://t.me/LideresCripto/1910"
-  },
-  {
-   "ts": 1798418423.2722974,
-   "tipo": "Noticias",
-   "texto": "noticias 27.12 19:40",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1909"
   }
  ]
 }
