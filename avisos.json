@@ -1,6 +1,15 @@
 {
- "actualizado": 1798809615.3335576,
+ "actualizado": 1798838407.0849097,
  "avisos": [
+  {
+   "ts": 1798837384.5474334,
+   "tipo": "Señal",
+   "texto": "historia BTC",
+   "monedas": [
+    "BTC"
+   ],
+   "url": "https://t.me/LideresCripto/1953"
+  },
   {
    "ts": 1798808771.2304635,
    "tipo": "Edición del radar",
@@ -183,15 +192,6 @@
     "BTC"
    ],
    "url": "https://t.me/LideresCripto/1923"
-  },
-  {
-   "ts": 1798520725.8039663,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $ZEC",
-   "monedas": [
-    "ZEC"
-   ],
-   "url": "https://t.me/LideresCripto/1921"
   }
  ]
 }
