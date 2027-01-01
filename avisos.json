@@ -1,6 +1,15 @@
 {
- "actualizado": 1798780810.1388836,
+ "actualizado": 1798784417.187804,
  "avisos": [
+  {
+   "ts": 1798783517.5034604,
+   "tipo": "Señal",
+   "texto": "pump $BTW",
+   "monedas": [
+    "BTW"
+   ],
+   "url": "https://t.me/LideresCripto/1950"
+  },
   {
    "ts": 1798779972.2037513,
    "tipo": "Señal",
@@ -176,15 +185,6 @@
    "texto": "noticias 28.12 19:32",
    "monedas": [],
    "url": "https://t.me/LideresCripto/1920"
-  },
-  {
-   "ts": 1798491722.887453,
-   "tipo": "Señal",
-   "texto": "historia HYPE",
-   "monedas": [
-    "HYPE"
-   ],
-   "url": "https://t.me/LideresCripto/1919"
   }
  ]
 }
