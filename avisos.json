@@ -1,6 +1,20 @@
 {
- "actualizado": 1798784417.187804,
+ "actualizado": 1798809615.3335576,
  "avisos": [
+  {
+   "ts": 1798808771.2304635,
+   "tipo": "Edición del radar",
+   "texto": "radar 01.01 08:06",
+   "monedas": [
+    "BTC",
+    "ETH",
+    "HYPE",
+    "MAGMA",
+    "HOME",
+    "ENA"
+   ],
+   "url": "https://t.me/LideresCripto/1951"
+  },
   {
    "ts": 1798783517.5034604,
    "tipo": "Señal",
@@ -178,13 +192,6 @@
     "ZEC"
    ],
    "url": "https://t.me/LideresCripto/1921"
-  },
-  {
-   "ts": 1798504331.1162348,
-   "tipo": "Noticias",
-   "texto": "noticias 28.12 19:32",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1920"
   }
  ]
 }
