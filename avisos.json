@@ -1,6 +1,13 @@
 {
- "actualizado": 1798752018.7385406,
+ "actualizado": 1798766410.6736703,
  "avisos": [
+  {
+   "ts": 1798764087.8859417,
+   "tipo": "Noticias",
+   "texto": "noticias 31.12 19:41",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1947"
+  },
   {
    "ts": 1798751113.7990377,
    "tipo": "Señal",
@@ -181,13 +188,6 @@
     "MAGMA"
    ],
    "url": "https://t.me/LideresCripto/1918"
-  },
-  {
-   "ts": 1798473968.8640103,
-   "tipo": "Guía",
-   "texto": "qué es el funding",
-   "monedas": [],
-   "url": "https://t.me/LideresCripto/1917"
   }
  ]
 }
