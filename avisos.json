@@ -1,6 +1,13 @@
 {
- "actualizado": 1798896011.89158,
+ "actualizado": 1798906821.5769157,
  "avisos": [
+  {
+   "ts": 1798906218.1010587,
+   "tipo": "Guía",
+   "texto": "qué son las liquidaciones",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1963"
+  },
   {
    "ts": 1798895488.7284439,
    "tipo": "Edición del radar",
@@ -183,15 +190,6 @@
     "MAGMA"
    ],
    "url": "https://t.me/LideresCripto/1930"
-  },
-  {
-   "ts": 1798607117.6627805,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $HYPE",
-   "monedas": [
-    "HYPE"
-   ],
-   "url": "https://t.me/LideresCripto/1928"
   }
  ]
 }
