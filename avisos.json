@@ -1,6 +1,15 @@
 {
- "actualizado": 1798852811.9506676,
+ "actualizado": 1798867212.9984848,
  "avisos": [
+  {
+   "ts": 1798866329.4765344,
+   "tipo": "Señal",
+   "texto": "acuerdo de líderes $ETH",
+   "monedas": [
+    "ETH"
+   ],
+   "url": "https://t.me/LideresCripto/1957"
+  },
   {
    "ts": 1798850529.6698682,
    "tipo": "Noticias",
@@ -177,19 +186,6 @@
     "HYPE"
    ],
    "url": "https://t.me/LideresCripto/1926"
-  },
-  {
-   "ts": 1798549929.5911553,
-   "tipo": "Edición del radar",
-   "texto": "radar 29.12 08:12",
-   "monedas": [
-    "BTC",
-    "ETH",
-    "ZEC",
-    "MAGMA",
-    "ICNT"
-   ],
-   "url": "https://t.me/LideresCripto/1924"
   }
  ]
 }
