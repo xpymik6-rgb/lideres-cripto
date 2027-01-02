@@ -1,6 +1,13 @@
 {
- "actualizado": 1798838407.0849097,
+ "actualizado": 1798852811.9506676,
  "avisos": [
+  {
+   "ts": 1798850529.6698682,
+   "tipo": "Noticias",
+   "texto": "noticias 01.01 19:42",
+   "monedas": [],
+   "url": "https://t.me/LideresCripto/1956"
+  },
   {
    "ts": 1798837384.5474334,
    "tipo": "Señal",
@@ -183,15 +190,6 @@
     "ICNT"
    ],
    "url": "https://t.me/LideresCripto/1924"
-  },
-  {
-   "ts": 1798524331.274902,
-   "tipo": "Señal",
-   "texto": "acuerdo de líderes $BTC",
-   "monedas": [
-    "BTC"
-   ],
-   "url": "https://t.me/LideresCripto/1923"
   }
  ]
 }
